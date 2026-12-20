@@ -1,9 +1,8 @@
-<p align="center"><img src="bilder/icon.png" width="96" alt="Exportr"></p>
+<p align="center"><img src="bilder/icon.png" width="96" alt="exportr"></p>
 
-<h1 align="center">Exportr</h1>
+<h1 align="center">exportr</h1>
 
-<p align="center">Videos und Musik als MP4 oder MP3 speichern – in der Qualität deiner Wahl.<br>
-YouTube, Spotify, SoundCloud, TikTok und über 1.000 weitere Plattformen.</p>
+<p align="center">videos & musik als mp4 / mp3 speichern</p>
 
 <p align="center">
   <a href="https://github.com/0x1fruitninja/exportr/releases/latest/download/Exportr-Setup.exe"><b>⬇ Für Windows herunterladen</b></a>
